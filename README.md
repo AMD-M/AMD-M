@@ -6,6 +6,11 @@
   <i>"Think like an attacker. Defend like an engineer."</i>
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/ahmed-mat-hana-52967a38a/">LinkedIn</a> |
+  <a href="https://github.com/AMD-M">GitHub</a>
+</p>
+
 ---
 
 ## 👨‍💻 About Me
@@ -21,6 +26,7 @@ My primary interests are:
 - 🔐 Cryptography & Encryption
 - 🛡️ VPN Technologies & Secure Communications
 - 🐍 Python for Cybersecurity & Automation
+- 🧠 AI & Machine Learning in Cybersecurity
 
 I believe practical experience is the foundation of becoming a good security professional.
 
@@ -74,11 +80,11 @@ I believe practical experience is the foundation of becoming a good security pro
 
 | Project | Description |
 |---|---|
-| 🔐 Secure Programming | Python application focusing on secure programming principles |
-| 🛡️ Intrusion Detection System | Machine Learning-based network attack detection |
-| 🌐 Network Security Labs | Networking, firewall configuration, and security testing |
-| 🛰️ IoT Satellite Telemetry | Raspberry Pi, MQTT, Firebase, and IoT monitoring |
-| ❤️ Heart Disease Prediction | Machine Learning classification project |
+| 🔐 SecureLearn | Django-based learning management system demonstrating authentication, access control, secure file handling, encryption, API security, and security testing. Developed as a group course project. |
+| 🛡️ Intrusion Detection System | Machine Learning-based network attack detection using Python. |
+| 🌐 Network Security Labs | Networking, firewall configuration, reconnaissance, and security testing. |
+| 🛰️ IoT Satellite Telemetry | IoT monitoring using Raspberry Pi, MQTT, and Firebase. |
+| ❤️ Heart Disease Prediction | Machine Learning classification using Python and Streamlit. |
 
 ---
 
@@ -93,6 +99,7 @@ I believe practical experience is the foundation of becoming a good security pro
 - Cryptography & Encryption
 - Python Security Automation
 - Linux Security
+- Vulnerability Analysis
 
 ---
 
@@ -111,7 +118,7 @@ when(your.code())
 
 I don't just want to understand how to use security tools.
 
-I want to understand what's happening behind them, how vulnerabilities work, and how to build stronger systems.
+I want to understand what's happening behind them, how vulnerabilities work, how attackers exploit weaknesses, and how to build stronger systems.
 
 ---
 
